@@ -1,128 +1,250 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HUNANIMA - Machines Agricoles Simples</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background-color: #fefefe;
-      color: #333;
-    }
-    header {
-      background-color: #2e7d32; /* Vert foncé */
-      color: #fdd835; /* Jaune vif */
-      padding: 20px;
-      text-align: center;
-    }
-    header h1 {
-      margin: 0;
-      font-size: 2.5em;
-    }
-    header p {
-      margin: 5px 0 0;
-      font-size: 1.2em;
-    }
-    nav {
-      background-color: #fdd835;
-      padding: 10px;
-      text-align: center;
-    }
-    nav a {
-      margin: 0 15px;
-      text-decoration: none;
-      font-weight: bold;
-      color: #2e7d32;
-    }
-    .hero {
-      background: url('https://i.pinimg.com/550x/a9/df/51/a9df5172829f8c05f5b92f97553d41ae.jpg') no-repeat center center/cover;
-      height: 350px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: white;
-      text-shadow: 2px 2px 4px #000;
-      font-size: 2em;
-    }
-    section {
-      padding: 50px 20px;
-      text-align: center;
-    }
-    section h2 {
-      color: #2e7d32;
-      margin-bottom: 20px;
-    }
-    .gallery {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 20px;
-    }
-    .gallery img {
-      width: 280px;
-      height: 180px;
-      object-fit: cover;
-      border-radius: 8px;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-    }
-    footer {
-      background-color: #2e7d32;
-      color: #fff;
-      text-align: center;
-      padding: 20px;
-    }
-    footer p {
-      margin: 5px 0;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blue Wave Digital LLC | Next-Gen Telecommunications & Data Grid</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;800&family=Plus+Jakarta+Sans:wght@300;400;600&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <style>
+        body { background-color: #04080f; color: #e2e8f0; font-family: 'Plus Jakarta Sans', sans-serif; overflow-x: hidden; }
+        .font-tech { font-family: 'Orbitron', sans-serif; }
+        .font-mono { font-family: 'Share Tech Mono', monospace; }
+        
+        /* Custom Theme Colors */
+        .text-cyan-neon { color: #00f0ff; }
+        .bg-cyan-neon { background-color: #00f0ff; }
+        .border-cyan-neon { border-color: #00f0ff; }
+        .text-lime-neon { color: #39ff14; }
+        
+        /* Layout Grid Accents */
+        .grid-bg {
+            background-image: linear-gradient(rgba(0, 240, 255, 0.03) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(0, 240, 255, 0.03) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+        
+        /* Scroll Animations */
+        .reveal { transition: all 1.2s cubic-bezier(0.16, 1, 0.3, 1); opacity: 0; transform: translateY(50px) scale(0.97); }
+        .reveal.active { opacity: 1; transform: translateY(0) scale(1); }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #04080f; }
+        ::-webkit-scrollbar-thumb { background: #00f0ff; border-radius: 3px; }
+
+        .glow-button {
+            position: relative;
+            transition: all 0.4s ease;
+            box-shadow: 0 0 15px rgba(0, 240, 255, 0.2);
+        }
+        .glow-button:hover {
+            box-shadow: 0 0 25px rgba(0, 240, 255, 0.6);
+            background-color: #00f0ff;
+            color: #04080f;
+        }
+    </style>
 </head>
-<body>
+<body class="antialiased grid-bg">
 
-  <header>
-    <h1>HUNANIMA</h1>
-    <p>Machines Agricoles Simples et Fiables</p>
-  </header>
+    <!-- Tech Framework Lines -->
+    <div class="fixed top-0 left-1/4 w-[1px] h-full bg-cyan-neon/5 pointer-events-none z-0"></div>
+    <div class="fixed top-0 left-3/4 w-[1px] h-full bg-cyan-neon/5 pointer-events-none z-0"></div>
 
-  <nav>
-    <a href="#about">À propos</a>
-    <a href="#gallery">Galerie</a>
-    <a href="#contact">Contact</a>
-  </nav>
+    <!-- Fixed Glass Navigation Header -->
+    <nav class="fixed w-full z-50 py-5 px-6 md:px-12 bg-[#04080f]/80 backdrop-blur-md border-b border-cyan-neon/10">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="font-tech text-xl md:text-2xl font-extrabold tracking-wider text-white flex items-center gap-2">
+                BLUE<span class="text-cyan-neon font-light">WAVE</span>
+                <span class="text-[9px] font-mono text-lime-neon border border-lime-neon/30 px-1.5 py-0.5 tracking-normal">TELECOM //</span>
+            </div>
+            <div class="hidden lg:flex items-center space-x-10 font-mono text-xs tracking-widest uppercase">
+                <a href="#architecture" class="text-zinc-400 hover:text-cyan-neon transition">01// Architecture</a>
+                <a href="#vectors" class="text-zinc-400 hover:text-cyan-neon transition">02// Core Vectors</a>
+                <a href="#infrastructure" class="text-zinc-400 hover:text-cyan-neon transition">03// Infrastructures</a>
+                <a href="#contact" class="border border-cyan-neon px-5 py-2 text-cyan-neon glow-button tracking-normal font-sans text-xs font-semibold">Connect Node</a>
+            </div>
+        </div>
+    </nav>
 
-  <div class="hero">
-    <p>Votre partenaire pour des machines agricoles durables</p>
-  </div>
+    <!-- Stage 1: Liquid Cyber Hero Interface -->
+    <section class="min-h-screen flex items-center justify-center relative px-6 z-10 pt-20">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-12 items-center w-full">
+            <div class="lg:col-span-7">
+                <div class="inline-flex items-center gap-2 px-3 py-1 bg-cyan-neon/5 border border-cyan-neon/20 rounded-full mb-6">
+                    <span class="w-2 h-2 rounded-full bg-lime-neon animate-pulse"></span>
+                    <span class="text-lime-neon font-mono text-[10px] tracking-widest uppercase">Global Network Protocol Active</span>
+                </div>
+                <h1 class="font-tech text-4xl md:text-6xl font-black text-white leading-none tracking-tight mb-8">
+                    THE SPECTRUM OF <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-neon to-blue-500">LIQUID DATA.</span>
+                </h1>
+                <p class="text-zinc-400 text-sm md:text-base max-w-xl leading-relaxed mb-10 font-light">
+                    Blue Wave Digital LLC engineers top-tier telecommunication pipelines, high-frequency network systems, and scalable digital transmissions bridging continents.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#vectors" class="bg-transparent border border-cyan-neon text-cyan-neon font-mono text-xs tracking-widest uppercase px-8 py-4 glow-button font-bold text-center">Scan Network Arrays</a>
+                    <a href="tel:18483688698" class="text-white font-mono text-xs border border-zinc-800 bg-zinc-950/40 px-8 py-4 hover:border-lime-neon transition duration-300 text-center flex items-center justify-center gap-2">
+                        <span class="text-lime-neon font-sans">●</span> +1 (848) 368-8698
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Strategic High-Tech Telecom Artwork Grid -->
+            <div class="lg:col-span-5 relative h-[50vh] lg:h-[65vh] w-full bg-[#051020]/60 border border-cyan-neon/20 p-2 rounded-xl backdrop-blur-sm">
+                <div class="w-full h-full relative overflow-hidden rounded-lg group">
+                    <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover brightness-75 group-hover:scale-105 transition duration-700 filter saturate-150 border border-cyan-neon/10" alt="Deep Sea Fiber Optic Cable Telecommunications Data Routing Infrastructure">
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#04080f] via-transparent to-transparent"></div>
+                </div>
+                <div class="absolute bottom-4 right-4 font-mono text-[10px] text-cyan-neon bg-[#04080f] px-3 py-1 border border-cyan-neon/20 rounded">// WAVE_FRONT_NODE_01</div>
+            </div>
+        </div>
+    </section>
 
-  <section id="about">
-    <h2>À propos de nous</h2>
-    <p>
-      Chez <strong>HUNANIMA</strong>, nous nous spécialisons dans la fabrication et la distribution de 
-      <strong>machines agricoles simples</strong> pour faciliter le travail des agriculteurs. 
-      Nos solutions combinent <em>durabilité, efficacité et innovation</em> afin de répondre aux besoins de toutes les exploitations.
-    </p>
-  </section>
+    <!-- Stage 2: Verified Corporate Alignment Registry (Deep Scroll 1) -->
+    <section id="architecture" class="py-44 px-6 md:px-12 bg-[#050c16]/70 border-y border-cyan-neon/10 relative">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-12 items-start">
+            <div class="lg:col-span-4 reveal">
+                <span class="text-lime-neon font-mono tracking-widest text-[10px] uppercase block mb-3">// REGULATORY NODE OVERVIEW</span>
+                <h2 class="font-tech text-xl md:text-3xl font-bold text-white tracking-wide">
+                    Telecommunication Framework Index
+                </h2>
+                <div class="w-20 h-[2px] bg-gradient-to-r from-cyan-neon to-transparent mt-6"></div>
+            </div>
+            <div class="lg:col-span-8 reveal font-light text-zinc-300 text-sm md:text-base space-y-6 leading-relaxed">
+                <p>
+                    As cataloged within the institutional telemetry system of **Screenshot 2026-06-04 163221.jpg**, Blue Wave Digital LLC is mapped under the technical governance header of **"All Other Telecommunications"**. Under the executive directive of key principal Shahriyar Smith, our global system pipelines operate from our designated terminal anchor point:
+                </p>
+                <div class="bg-black/40 border border-zinc-800 p-6 font-mono text-xs rounded-lg text-cyan-neon tracking-wider max-w-xl">
+                    <p class="text-zinc-500 mb-2">// TERMINAL FIELD SITE LOCATION:</p>
+                    <p class="text-white font-sans text-sm font-semibold">10350 SW Crestwood Ct, Beaverton, OR, 97008-6641, United States</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-  <section id="gallery">
-    <h2>Nos Machines</h2>
-    <div class="gallery">
-      <img src="http://ogden_images.s3.amazonaws.com/www.motherearthnews.com/images/2014/11/22234423/Boaz-Mini-Combine-jpg.jpg" alt="Mini moissonneuse">
-      <img src="https://krs-agro.ru/products/zagotovka_kormov/elho/19/7.jpg" alt="Machine agricole">
-      <img src="https://img.mod-network.net/files/images/6218ac69d37fb/SimpleFarmSilov1000_6222.jpg" alt="Équipement agricole simple">
-    </div>
-  </section>
+    <!-- Stage 3: Operational Vectors & Telecommunication Capabilities (Deep Scroll 2) -->
+    <section id="vectors" class="py-48 px-6 md:px-12">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-32 text-center reveal">
+                <span class="text-cyan-neon font-mono uppercase tracking-[0.3em] text-[10px] block mb-2">Technical Matrix Arrays // 02</span>
+                <h2 class="font-tech text-2xl md:text-5xl font-black text-white">COMMUNICATION VECTOR SYSTEM</h2>
+            </div>
 
-  <section id="contact">
-    <h2>Contactez-nous</h2>
-    <p><strong>Email :</strong> admin@tyusex.shop</p>
-    <p><strong>Téléphone :</strong> +33 7 38 50 26 36</p>
-    <p><strong>Adresse :</strong> Avenue Baratier, Montmorency, 95160, France</p>
-  </section>
+            <!-- 3-Column Asymmetric Infrastructure Grid -->
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- Vector Box 1 -->
+                <div class="bg-[#050d1a]/80 p-5 border border-zinc-900 rounded-xl hover:border-cyan-neon/30 transition duration-500 reveal group">
+                    <div class="overflow-hidden mb-6 h-60 rounded-lg bg-zinc-950">
+                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover filter contrast-125 saturate-100 group-hover:filter-none transition duration-500" alt="Datacenter Server Rack Array Data Infrastructure Pipelines">
+                    </div>
+                    <span class="text-lime-neon font-mono text-[10px] block mb-2">VECTOR // ALPHA</span>
+                    <h3 class="font-tech text-lg text-white font-bold mb-3">Broadband Infrastructure</h3>
+                    <p class="text-zinc-400 text-xs leading-relaxed font-light">Deployment and optimization of deep-sea fiber optics, ultra-broadband routing matrices, and low-latency transactional links.</p>
+                </div>
 
-  <footer>
-    <p>&copy; 2025 HUNANIMA - Tous droits réservés.</p>
-  </footer>
+                <!-- Vector Box 2 -->
+                <div class="bg-[#050d1a]/80 p-5 border border-zinc-900 rounded-xl hover:border-cyan-neon/30 transition duration-500 reveal lg:translate-y-8 group">
+                    <div class="overflow-hidden mb-6 h-60 rounded-lg bg-zinc-950">
+                        <img src="https://images.unsplash.com/photo-1562408590-e32931084e23?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover filter contrast-125 saturate-100 group-hover:filter-none transition duration-500" alt="Microchip Circuits Telecommunication Engineering Network Traces">
+                    </div>
+                    <span class="text-cyan-neon font-mono text-[10px] block mb-2">VECTOR // BETA</span>
+                    <h3 class="font-tech text-lg text-white font-bold mb-3">Signal Routing & Transmission</h3>
+                    <p class="text-zinc-400 text-xs leading-relaxed font-light">Custom telecommunication protocol design, frequency mapping, and high-volume digital stream encryption layers.</p>
+                </div>
 
+                <!-- Vector Box 3 -->
+                <div class="bg-[#050d1a]/80 p-5 border border-zinc-900 rounded-xl hover:border-cyan-neon/30 transition duration-500 reveal group">
+                    <div class="overflow-hidden mb-6 h-60 rounded-lg bg-zinc-950">
+                        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover filter contrast-125 saturate-100 group-hover:filter-none transition duration-500" alt="Cyber Security Network Command Console Lines Code">
+                    </div>
+                    <span class="text-zinc-500 font-mono text-[10px] block mb-2">VECTOR // GAMMA</span>
+                    <h3 class="font-tech text-lg text-white font-bold mb-3">Satellite & Network Nodes</h3>
+                    <p class="text-zinc-400 text-xs leading-relaxed font-light">Architecting advanced remote point-to-point satellite dishes, wireless relay networks, and local area backbone transceivers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stage 4: Abstract Optical Data Stream Banner (Deep Scroll 3) -->
+    <section class="h-[60vh] relative overflow-hidden bg-black border-t border-cyan-neon/10">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop" class="absolute inset-0 w-full h-full object-cover opacity-10 filter hue-rotate-180 contrast-200" alt="Printed Circuit Board Tech Pathways Electronic Telecommunications Background">
+        <div class="absolute inset-0 flex items-center justify-center text-center px-6">
+            <div class="max-w-3xl reveal">
+                <span class="text-cyan-neon font-mono text-xs tracking-[0.4em] uppercase block mb-4">// CORE VALUE TRANSMISSION</span>
+                <h3 class="font-tech text-xl md:text-3xl text-zinc-100 font-normal leading-relaxed tracking-wide">
+                    "Connecting high-capacity data waves across localized borders with seamless architectural integrity."
+                </h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stage 5: System Telemetry Privacy Enclave (Deep Scroll 4) -->
+    <section id="infrastructure" class="py-44 px-6 md:px-12 bg-[#03060c]">
+        <div class="max-w-4xl mx-auto bg-[#050e1a] border border-cyan-neon/20 p-6 md:p-12 rounded-xl reveal relative">
+            <div class="absolute top-0 right-12 w-16 h-[2px] bg-lime-neon"></div>
+            <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-8 pb-4 border-b border-zinc-900">
+                <div>
+                    <h3 class="font-tech text-lg font-bold text-white tracking-wide">TELECOMMUNICATION INSULATION STATEMENT</h3>
+                    <p class="text-zinc-500 font-mono text-[10px] uppercase tracking-wider mt-1">Security Directive Matrix // 2026</p>
+                </div>
+                <div class="mt-4 sm:mt-0 text-[10px] font-mono font-bold text-lime-neon border border-lime-neon/20 px-3 py-1 bg-lime-neon/5 tracking-wider rounded">SPECTRUM_SECURE // ACCESSED</div>
+            </div>
+            <div class="h-48 overflow-y-scroll pr-2 text-xs font-mono tracking-wide leading-relaxed text-zinc-400">
+                <p class="text-white font-bold mb-3">PROTOCOLS INITIATED: JUNE 2026</p>
+                <p class="mb-4">Blue Wave Digital LLC strictly limits telecommunications data logging pipelines. All system telemetry indexes, structural connection payloads, and customer operational pipelines are kept clean of open-web indexing scrapers.</p>
+                
+                <h4 class="text-cyan-neon font-tech font-bold mt-4 mb-1">01 // Node Payload Isolation</h4>
+                <p class="mb-4">All transmission sequences directed through our active portal mail core (contact@bluewavedigitalllc.org) or analog interface node (+1 848-368-8698) are contained inside private local structures.</p>
+                
+                <h4 class="text-cyan-neon font-tech font-bold mt-4 mb-1">02 // Grid Security Parameters</h4>
+                <p class="mb-4">Operational telecom channels, network routing graphs, and spectrum distribution data blocks are fully insulated from data extraction routines.</p>
+                
+                <h4 class="text-cyan-neon font-tech font-bold mt-4 mb-1">03 // Jurisdiction Matrix</h4>
+                <p>All logistical system provisions and operational communication agreements correspond strictly to the legal mandates deployed in Beaverton, Oregon, United States.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stage 6: Modern Tech Terminus Footer (Deep Scroll 5) -->
+    <footer id="contact" class="py-28 px-6 md:px-12 bg-[#020408] text-zinc-500 border-t border-zinc-900 relative z-10">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16">
+            <div>
+                <h2 class="font-tech text-3xl md:text-5xl font-black mb-10 text-white tracking-tight">INITIALIZE CORRESPONDENCE</h2>
+                <div class="space-y-8">
+                    <div>
+                        <span class="text-zinc-600 font-mono text-[9px] tracking-widest block mb-1 uppercase">Digital Node Network Core</span>
+                        <a href="mailto:contact@bluewavedigitalllc.org" class="text-lg md:text-2xl font-bold text-cyan-neon hover:text-white transition tracking-wide break-all">contact@bluewavedigitalllc.org</a>
+                    </div>
+                    <div>
+                        <span class="text-zinc-600 font-mono text-[9px] tracking-widest block mb-1 uppercase">Analog Base Station Line</span>
+                        <a href="tel:18483688698" class="text-lg md:text-2xl font-bold text-white hover:text-cyan-neon transition tracking-wide">+1 (848) 368-8698</a>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:text-right flex flex-col justify-end items-start lg:items-end">
+                <span class="text-zinc-600 font-mono text-[9px] tracking-widest block mb-2 uppercase">Physical System Coordinates</span>
+                <p class="font-tech text-base md:text-xl font-medium leading-relaxed text-zinc-300 tracking-wide">
+                    10350 SW Crestwood Ct<br>
+                    Beaverton, OR, 97008-6641<br>
+                    United States
+                </p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto mt-24 pt-8 border-t border-zinc-900/40 flex flex-col md:flex-row justify-between text-[9px] text-zinc-600 uppercase tracking-widest font-mono">
+            <p>&copy; 2026 BLUE WAVE DIGITAL LLC. NETWORK CHANNELS LOCKED.</p>
+            <p>LOCAL LINK // BEAVERTON, OREGON, USA</p>
+        </div>
+    </footer>
+
+    <!-- Intersection Observer Script for Smooth Launch Triggering -->
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('active');
+            });
+        }, { threshold: 0.05 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
 </body>
 </html>
